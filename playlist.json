@@ -1,0 +1,29 @@
+{
+  "defaults": {
+    "duration": 8000,
+    "transitionMs": 400
+  },
+  "slides": [
+    {
+      "type": "video",
+      "src": "/media/1755809623865_BaristaCafe.mp4",
+      "fit": "contain",
+      "duration": 6000,
+      "muted": true
+    },
+    {
+      "type": "video",
+      "src": "/media/1755810290980_barista.mp4",
+      "fit": "contain",
+      "duration": 6000,
+      "muted": true
+    },
+    {
+      "type": "video",
+      "src": "/media/1755808901258_empanadas.mp4",
+      "fit": "cover",
+      "duration": "auto",
+      "muted": true
+    }
+  ]
+}
